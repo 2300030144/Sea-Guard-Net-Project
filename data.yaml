@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 28
+names: ['00_Unknown', '01_Clam', '02_Coral', '04_Dolphin', '06_Fish', '07_Jellyfish', '09_Nudibranch', '10_Octopus', '14_Stingray', '15_Sea-Urchin', '16_Shark', '18_Squid', '19_Starfish', '20', '21_Whale', '22_Plastic', '23_Wreckage', '24_ROV', '25_Rock', '26_Trash', '27_Diver', '28_Reef', '29_Holothurian', '30_Echinus', '31_Sea_Bed', '32_Sea_Lion', '33_Sea_Anemone', '34_Cuttle_fish']
+
+roboflow:
+  workspace: subsetdataset
+  project: ruod-zhu5h
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/subsetdataset/ruod-zhu5h/dataset/4
